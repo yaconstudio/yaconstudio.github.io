@@ -1,0 +1,50 @@
+<!doctype html>
+<html lang="es">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="theme-color" content="#281042">
+<meta name="description" content="Explora las apps y extensiones YaCon para estudiar, gestionar tu negocio y resolver tareas del día a día.">
+<title>Descargas · YaCon Studio</title>
+<link rel="icon" type="image/svg+xml" href="../assets/logo-yc-redondo.svg">
+<link rel="stylesheet" href="../styles.css">
+<script src="../productos.js" defer></script><script src="../patrocinio.js" defer></script><script src="../descargas.js" defer></script>
+</head>
+<body>
+<header class="top" id="inicio">
+  <div class="wrap bar">
+    <a class="brand" href="../index.html"><span class="brand-icon" aria-hidden="true"></span>YaCon <span>Studio</span></a>
+    <nav aria-label="Navegación principal"><div class="nav-group"><a href="../index.html">Inicio</a><a href="../catalogo/index.html">Catálogo</a><a href="../descargas/index.html" aria-current="page">Descargas</a><a href="../novedades/index.html">Novedades</a></div><div class="nav-group"><a href="../guias/index.html">Guías</a><a href="../desarrollo/index.html">Desarrollo</a><a href="../foro/index.html">Foro</a><a href="../soporte/index.html">Soporte</a></div></nav>
+  </div>
+</header>
+<main class="wrap" id="contenido">
+<section class="page-section downloads" aria-labelledby="downloads-title">
+  <div class="section-heading">
+    <h1 id="downloads-title">Descargas</h1>
+    <p>Selecciona un producto para consultar sus opciones de instalación.</p>
+  </div>
+  <label class="download-picker">Producto
+    <select id="product-select"><option value="">Selecciona una herramienta</option></select>
+  </label>
+  <div id="download-content" class="download-content"></div>
+  <noscript>Activa JavaScript para consultar las opciones de descarga.</noscript>
+</section>
+<dialog id="sponsor-dialog" aria-labelledby="sponsor-title">
+  <div class="sponsor-heading">
+    <p class="sponsor-label">Publicidad</p>
+    <form method="dialog"><button class="close" aria-label="Cerrar anuncio" autofocus>×</button></form>
+  </div>
+  <h2 id="sponsor-title">Anuncio de patrocinador</h2>
+  <p id="sponsor-explanation"></p>
+  <video id="sponsor-video" controls playsinline preload="none" aria-label="Video publicitario"></video>
+  <p id="sponsor-status" role="status"></p>
+  <div class="sponsor-actions">
+    <button class="secondary" type="button" id="sponsor-retry" hidden>Volver a intentar</button>
+    <a class="primary" id="sponsor-download" hidden></a>
+  </div>
+</dialog>
+
+</main>
+<footer class="wrap footer"><a class="brand" href="../index.html"><span class="brand-icon" aria-hidden="true"></span>YaCon <span>Studio</span></a><span>República Dominicana</span></footer>
+</body>
+</html>

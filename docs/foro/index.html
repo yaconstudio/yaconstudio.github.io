@@ -1,0 +1,41 @@
+<!doctype html>
+<html lang="es">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="theme-color" content="#281042">
+<meta name="description" content="Explora las apps y extensiones YaCon para estudiar, gestionar tu negocio y resolver tareas del día a día.">
+<title>Foro · YaCon Studio</title>
+<link rel="icon" type="image/svg+xml" href="../assets/logo-yc-redondo.svg">
+<link rel="stylesheet" href="../styles.css">
+
+<script src="../foro.js" defer></script>
+</head>
+<body>
+<header class="top" id="inicio">
+  <div class="wrap bar">
+    <a class="brand" href="../index.html"><span class="brand-icon" aria-hidden="true"></span>YaCon <span>Studio</span></a>
+    <nav aria-label="Navegación principal"><div class="nav-group"><a href="../index.html">Inicio</a><a href="../catalogo/index.html">Catálogo</a><a href="../descargas/index.html">Descargas</a><a href="../novedades/index.html">Novedades</a></div><div class="nav-group"><a href="../guias/index.html">Guías</a><a href="../desarrollo/index.html">Desarrollo</a><a href="../foro/index.html" aria-current="page">Foro</a><a href="../soporte/index.html">Soporte</a></div></nav>
+  </div>
+</header>
+<main class="wrap" id="contenido">
+<section class="page-section" aria-labelledby="forum-title">
+    <div class="section-heading"><h1 id="forum-title">Foro de YaCon</h1><p>Haz preguntas, comparte sugerencias o reporta un problema con una herramienta.</p></div>
+    
+    <p class="notice">Modo local: los temas y respuestas se guardan en este navegador y solo tú puedes verlos.</p>
+    <noscript>Activa JavaScript para usar el foro local.</noscript>
+    <div class="forum-grid">
+      <section class="forum-panel"><h2>Temas recientes</h2><p id="forum-empty">Todavía no hay temas en este navegador.</p><ul class="forum-list" hidden></ul></section>
+      <section class="forum-panel" id="nuevo-tema"><h2>Nuevo tema</h2><form class="forum-form" hidden>
+    <label>Categoría<select name="categoria"><option>Preguntas</option><option>Sugerencias</option><option>Problemas técnicos</option></select></label>
+    <label>Título<input name="titulo" required minlength="5" maxlength="110" value=""></label>
+    <label>Nombre visible<input name="autor" required maxlength="40" value=""></label>
+    <label>Mensaje<textarea name="mensaje" required minlength="5" maxlength="2000"></textarea></label>
+    <button class="primary" type="submit">Publicar tema</button>
+  </form><p id="forum-status" role="status"></p></section>
+    </div>
+  </section>
+</main>
+<footer class="wrap footer"><a class="brand" href="../index.html"><span class="brand-icon" aria-hidden="true"></span>YaCon <span>Studio</span></a><span>República Dominicana</span></footer>
+</body>
+</html>
