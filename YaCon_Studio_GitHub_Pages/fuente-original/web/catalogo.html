@@ -1,0 +1,13 @@
+  <section class="catalog catalog-page" aria-labelledby="catalog-title">
+    <div class="section-heading"><h1 id="catalog-title">Catálogo de herramientas</h1><p>Elige una herramienta para consultar sus funciones y opciones de descarga.</p></div>
+    <div class="controls">
+      <div class="filters" role="group" aria-label="Filtrar por tipo de producto">
+        <button type="button" data-filter="all" aria-pressed="true">Todos</button><button type="button" data-filter="app" aria-pressed="false">Apps</button><button type="button" data-filter="extension" aria-pressed="false">Extensiones</button>
+      </div>
+      <label class="search"><span aria-hidden="true"></span><input type="search" id="search" placeholder="Buscar una herramienta" aria-label="Buscar una herramienta"></label>
+    </div>
+    <p id="results" class="sr-only" role="status"></p>
+    <div class="products" id="products"></div>
+    <div class="empty" id="empty" hidden><p>No encontramos herramientas con esa búsqueda.</p><button type="button" id="reset">Ver todas las herramientas</button></div>
+    <noscript>Activa JavaScript para explorar las fichas del catálogo.</noscript>
+  </section>

@@ -1,0 +1,38 @@
+<!doctype html>
+<html lang="es">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="theme-color" content="#281042">
+<meta name="description" content="Explora las apps y extensiones YaCon para estudiar, gestionar tu negocio y resolver tareas del día a día.">
+<title>Catálogo · YaCon Studio</title>
+<link rel="icon" type="image/svg+xml" href="../assets/logo-yc-redondo.svg">
+<link rel="stylesheet" href="../styles.css">
+<script src="../productos.js" defer></script><script src="../catalogo.js" defer></script>
+</head>
+<body>
+<header class="top" id="inicio">
+  <div class="wrap bar">
+    <a class="brand" href="../index.html"><span class="brand-icon" aria-hidden="true"></span>YaCon <span>Studio</span></a>
+    <nav aria-label="Navegación principal"><div class="nav-group"><a href="../index.html">Inicio</a><a href="../catalogo/index.html" aria-current="page">Catálogo</a><a href="../descargas/index.html">Descargas</a><a href="../novedades/index.html">Novedades</a></div><div class="nav-group"><a href="../guias/index.html">Guías</a><a href="../desarrollo/index.html">Desarrollo</a><a href="../foro/index.html">Foro</a><a href="../soporte/index.html">Soporte</a></div></nav>
+  </div>
+</header>
+<main class="wrap" id="contenido">
+  <section class="catalog catalog-page" aria-labelledby="catalog-title">
+    <div class="section-heading"><h1 id="catalog-title">Catálogo de herramientas</h1><p>Elige una herramienta para consultar sus funciones y opciones de descarga.</p></div>
+    <div class="controls">
+      <div class="filters" role="group" aria-label="Filtrar por tipo de producto">
+        <button type="button" data-filter="all" aria-pressed="true">Todos</button><button type="button" data-filter="app" aria-pressed="false">Apps</button><button type="button" data-filter="extension" aria-pressed="false">Extensiones</button>
+      </div>
+      <label class="search"><span aria-hidden="true"></span><input type="search" id="search" placeholder="Buscar una herramienta" aria-label="Buscar una herramienta"></label>
+    </div>
+    <p id="results" class="sr-only" role="status"></p>
+    <div class="products" id="products"></div>
+    <div class="empty" id="empty" hidden><p>No encontramos herramientas con esa búsqueda.</p><button type="button" id="reset">Ver todas las herramientas</button></div>
+    <noscript>Activa JavaScript para explorar las fichas del catálogo.</noscript>
+  </section>
+
+</main>
+<footer class="wrap footer"><a class="brand" href="../index.html"><span class="brand-icon" aria-hidden="true"></span>YaCon <span>Studio</span></a><span>República Dominicana</span></footer>
+</body>
+</html>

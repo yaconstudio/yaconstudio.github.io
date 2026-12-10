@@ -1,0 +1,25 @@
+<section class="page-section downloads" aria-labelledby="downloads-title">
+  <div class="section-heading">
+    <h1 id="downloads-title">Descargas</h1>
+    <p>Selecciona un producto para consultar sus opciones de instalación.</p>
+  </div>
+  <label class="download-picker">Producto
+    <select id="product-select"><option value="">Selecciona una herramienta</option></select>
+  </label>
+  <div id="download-content" class="download-content"></div>
+  <noscript>Activa JavaScript para consultar las opciones de descarga.</noscript>
+</section>
+<dialog id="sponsor-dialog" aria-labelledby="sponsor-title">
+  <div class="sponsor-heading">
+    <p class="sponsor-label">Publicidad</p>
+    <form method="dialog"><button class="close" aria-label="Cerrar anuncio" autofocus>×</button></form>
+  </div>
+  <h2 id="sponsor-title">Anuncio de patrocinador</h2>
+  <p id="sponsor-explanation"></p>
+  <video id="sponsor-video" controls playsinline preload="none" aria-label="Video publicitario"></video>
+  <p id="sponsor-status" role="status"></p>
+  <div class="sponsor-actions">
+    <button class="secondary" type="button" id="sponsor-retry" hidden>Volver a intentar</button>
+    <a class="primary" id="sponsor-download" hidden></a>
+  </div>
+</dialog>
