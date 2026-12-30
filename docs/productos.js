@@ -1,6 +1,9 @@
+const testerSignupUrl = 'https://docs.google.com/forms/d/e/1FAIpQLSc-gfO6qw5eSujHDpTuuw_2W24uP6w0SoIvrl8c9Jh-aRFZBg/viewform?usp=header';
+
 const catalog = [
   {
     id: 'pensum-control', name: 'Pensum Control', types: ['app', 'extension'], platform: 'Android · Chrome y Edge', color: 'violet', icon: 'planner',
+    closedTestPlatform: 'Android',
     summary: 'Marca tus materias aprobadas y revisa qué te falta para terminar la carrera.',
     description: 'Lleva el control de tu pensum universitario y actualiza tu progreso a medida que apruebas materias.',
     features: ['Marca manualmente las materias aprobadas.', 'Consulta materias y créditos pendientes.', 'Estima el tiempo para terminar considerando los semestres y el verano.'],
