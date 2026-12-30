@@ -206,7 +206,7 @@ dialog li+li{margin-top:5px}
   gap:20px;
   margin-top:19px;
 }
-.download-details-with-test h3 { margin-top:0; }
+.download-card .download-details-with-test h3 { margin-top:0; }
 .closed-test-panel {
   display:grid;
   justify-items:start;
