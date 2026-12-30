@@ -14,7 +14,13 @@ function productCard(product) {
   const link = element('a', 'card-button', 'Ir a descarga');
   link.href = '../descargas/index.html?producto=' + encodeURIComponent(product.id);
   link.setAttribute('aria-label', 'Ir a la descarga de ' + product.name);
-  article.append(top, title, element('p', '', product.summary), link);
+  const closedTest = product.id === 'pensum-control';
+  const status = element(
+    'span',
+    closedTest ? 'product-status is-closed-test' : 'product-status',
+    closedTest ? 'En prueba cerrada' : 'En desarrollo'
+  );
+  article.append(top, title, status, element('p', '', product.summary), link);
   return article;
 }
 
