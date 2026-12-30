@@ -7,6 +7,23 @@ for (const product of catalog) {
   picker.append(option);
 }
 
+function closedTestPanel(product) {
+  const panel = element('a', 'closed-test-panel');
+  panel.href = testerSignupUrl;
+  panel.setAttribute('aria-labelledby', 'closed-test-action');
+  panel.setAttribute('aria-describedby', 'closed-test-description');
+  const description = element(
+    'span',
+    'closed-test-description',
+    `La versión para ${product.closedTestPlatform} de ${product.name} está en prueba cerrada en Google Play. Inscríbete si quieres formar parte del grupo de testers.`
+  );
+  description.id = 'closed-test-description';
+  const action = element('span', 'closed-test-action', 'Inscribirme como tester');
+  action.id = 'closed-test-action';
+  panel.append(element('strong', 'closed-test-title', 'En prueba cerrada'), description, action);
+  return panel;
+}
+
 function renderDownload() {
   const id = new URLSearchParams(location.search).get('producto');
   const product = catalog.find(entry => entry.id === id);
@@ -47,7 +64,17 @@ function renderDownload() {
       links.append(button);
     }
   }
-  box.append(header, element('p', '', product.description), element('h3', '', 'Qué puedes hacer'), list, links);
+  const features = element('div');
+  features.append(element('h3', '', 'Qué puedes hacer'), list);
+
+  const details = element('div');
+  details.append(features);
+  if (product.closedTestPlatform) {
+    box.classList.add('download-card-with-test');
+    details.className = 'download-details-with-test';
+    details.append(closedTestPanel(product));
+  }
+  box.append(header, element('p', '', product.description), details, links);
   content.append(box);
 }
 
