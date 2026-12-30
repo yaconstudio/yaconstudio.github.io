@@ -147,6 +147,20 @@ h1 em{color:var(--blue);font-style:normal}
 .violet{background:var(--violet);color:#5139b3}.mint{background:var(--mint);color:#176450}.peach{background:var(--peach);color:#9b4c25}.blue{background:var(--sky);color:#234db5}.pink{background:var(--pink);color:#932966}.lime{background:var(--lime);color:#496320}
 .platform{color:#4f5468;font-size:.875rem;font-weight:650;text-align:right}
 .card h3{font-size:1.21rem;letter-spacing:-.038em;line-height:1.18}
+.product-status {
+  margin-top:8px;
+  padding:4px 8px;
+  border-radius:6px;
+  color:#6c3d10;
+  background:#fff0d9;
+  font-size:.8125rem;
+  font-weight:700;
+  line-height:1.3;
+}
+.product-status.is-closed-test {
+  color:#174a42;
+  background:#dff6ed;
+}
 .card p{margin:8px 0 14px;font-size:.98rem;color:var(--muted);line-height:1.5}
 .card-button,.empty button{border:0;background:transparent;color:#2539b8;font-weight:740;padding:0;margin-top:auto;min-height:32px;text-align:left}
 .empty{text-align:center;background:#fff;border:1px solid var(--line);border-radius:15px;padding:30px;color:var(--muted)}
