@@ -198,6 +198,44 @@ dialog li+li{margin-top:5px}
 .download-picker select,.forum-form input,.forum-form select,.forum-form textarea{width:100%;padding:11px 13px;border:1px solid #d9d9df;border-radius:9px;background:#fff;color:var(--ink);font:inherit}
 .download-card,.forum-panel,.forum-post{padding:clamp(17px,4vw,29px);border:1px solid #e1e1e5;border-radius:15px;background:#fff}
 .download-card{max-width:764px}
+.download-card-with-test { max-width:920px; }
+.download-details-with-test {
+  display:grid;
+  grid-template-columns:minmax(0,1fr) minmax(245px, 34%);
+  align-items:start;
+  gap:20px;
+  margin-top:19px;
+}
+.download-card .download-details-with-test h3 { margin-top:0; }
+.closed-test-panel {
+  display:grid;
+  justify-items:start;
+  gap:7px;
+  padding:16px;
+  border:1px solid #a7d9bd;
+  border-radius:10px;
+  background:#e8f7ef;
+  color:#183b2d;
+}
+.closed-test-panel:hover {
+  background:#dcf3e6;
+  border-color:#146c4e;
+}
+.closed-test-panel:focus-visible { outline:3px solid #146c4e; outline-offset:3px; }
+.closed-test-title { font-size:1.08rem; }
+.closed-test-description { font-size:.92rem; line-height:1.5; }
+.closed-test-action {
+  margin-top:4px;
+  padding:8px 12px;
+  border-radius:7px;
+  background:#146c4e;
+  color:#fff;
+  font-size:.92rem;
+  font-weight:700;
+}
+@media (max-width:680px) {
+  .download-details-with-test { grid-template-columns:1fr; gap:16px; }
+}
 .download-card h2,.forum-panel h2{font-size:clamp(1.4rem,4vw,2rem);line-height:1.1;letter-spacing:-.045em}
 .download-card h3{margin-top:19px}
 .download-card ul{padding-left:21px;margin:8px 0 0}

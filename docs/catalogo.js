@@ -14,7 +14,7 @@ function productCard(product) {
   const link = element('a', 'card-button', 'Ir a descarga');
   link.href = '../descargas/index.html?producto=' + encodeURIComponent(product.id);
   link.setAttribute('aria-label', 'Ir a la descarga de ' + product.name);
-  const closedTest = product.id === 'pensum-control';
+  const closedTest = Boolean(product.closedTestPlatform);
   const status = element(
     'span',
     closedTest ? 'product-status is-closed-test' : 'product-status',
