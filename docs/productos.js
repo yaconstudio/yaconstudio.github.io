@@ -31,6 +31,13 @@ const catalog = [
     links: []
   },
   {
+    id: 'yacon-cyber-control', name: 'YaCon Cyber Control', types: ['app'], platform: 'Windows', color: 'blue', icon: 'chart',
+    summary: 'Administra el tiempo de uso de las computadoras, las tarifas y la caja de tu centro de internet.',
+    description: 'Sistema en desarrollo para centros de computadoras y cibercafés. Está pensado para administrar estaciones desde una PC principal a través de la red local. Aún no está disponible para descarga pública.',
+    features: ['Asigna, amplía y transfiere tiempo entre estaciones.', 'Gestiona tarifas, cobros y servicios de impresión y escaneo.', 'Organiza usuarios y permisos para administradores, supervisores y cajeros.'],
+    links: []
+  },
+  {
     id: 'webp-jpg', name: 'WebP → JPG Converter', types: ['extension'], platform: 'Extensión de navegador', color: 'pink', icon: 'image',
     summary: 'Convierte imágenes WebP a JPG, individualmente o por lotes.',
     description: 'Una extensión para convertir imágenes al formato JPG desde el navegador.',
