@@ -1,14 +1,9 @@
 <!doctype html>
 <html lang="es">
 <head>
-<script async src="https://www.googletagmanager.com/gtag/js?id=G-4GSFQ1YHC1"></script>
-<script>
-  window.dataLayer = window.dataLayer || [];
-  function gtag() { dataLayer.push(arguments); }
-  gtag('js', new Date());
-  gtag('config', 'G-4GSFQ1YHC1', { allow_google_signals: false, allow_ad_personalization_signals: false });
-</script>
 <meta charset="utf-8">
+<meta http-equiv="Content-Security-Policy" content="default-src 'none'; base-uri 'none'; object-src 'none'; frame-src 'none'; form-action 'self'; script-src 'self'; style-src 'self'; img-src 'self'; font-src 'self'; media-src 'self'; connect-src 'none'">
+<meta name="referrer" content="no-referrer">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <meta name="theme-color" content="#281042">
 <meta name="description" content="Explora las apps y extensiones YaCon para estudiar, gestionar tu negocio y resolver tareas del día a día.">
@@ -29,7 +24,13 @@
 <section class="page-section" aria-labelledby="forum-title">
     <div class="section-heading"><h1 id="forum-title">Foro de YaCon</h1><p>Haz preguntas, comparte sugerencias o reporta un problema con una herramienta.</p></div>
     
-    <p class="notice">Modo local: los temas y respuestas se guardan en este navegador y solo tú puedes verlos.</p>
+    <p class="notice">Los temas y respuestas se guardan en este navegador. YaCon Studio no recibe estos mensajes. Cualquier persona que use el mismo perfil del navegador puede verlos. Evita incluir contraseñas, correos, nombres completos o datos confidenciales.</p>
+    <details class="forum-panel">
+      <summary>Administrar datos guardados del foro</summary>
+      <p>Puedes borrar todos los temas y respuestas guardados por este foro en este navegador.</p>
+      <button class="secondary" id="erase-forum" type="button" hidden>Borrar datos del foro</button>
+      <p id="forum-storage-status" role="status"></p>
+    </details>
     <noscript>Activa JavaScript para usar el foro local.</noscript>
     <div class="forum-grid">
       <section class="forum-panel"><h2>Temas recientes</h2><p id="forum-empty">Todavía no hay temas en este navegador.</p><ul class="forum-list" hidden></ul></section>
@@ -43,6 +44,6 @@
     </div>
   </section>
 </main>
-<footer class="wrap footer"><a class="brand" href="../index.html"><span class="brand-icon" aria-hidden="true"></span>YaCon <span>Studio</span></a><span>República Dominicana</span></footer>
+<footer class="wrap footer"><a class="brand" href="../index.html"><span class="brand-icon" aria-hidden="true"></span>YaCon <span>Studio</span></a><span>República Dominicana · <a href="/privacidad/index.html">Privacidad web</a></span></footer>
 </body>
 </html>
