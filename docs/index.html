@@ -17,47 +17,44 @@
 <link rel="stylesheet" href="./styles.css">
 
 </head>
-<body>
+<body class="home-page">
 <header class="top" id="inicio">
   <div class="wrap bar">
     <a class="brand" href="./index.html"><span class="brand-icon" aria-hidden="true"></span>YaCon <span>Studio</span></a>
     <nav aria-label="Navegación principal"><div class="nav-group"><a href="./index.html" aria-current="page">Inicio</a><a href="./catalogo/index.html">Catálogo</a><a href="./descargas/index.html">Descargas</a><a href="./novedades/index.html">Novedades</a></div><div class="nav-group"><a href="./guias/index.html">Guías</a><a href="./desarrollo/index.html">Desarrollo</a><a href="./foro/index.html">Foro</a><a href="./soporte/index.html">Soporte</a></div></nav>
   </div>
 </header>
-<main class="wrap" id="contenido">
-  <section class="hero" aria-labelledby="headline">
-    <div class="hero-copy">
-      <h1 id="headline">Apps para hacer<br class="desktop"> <em>más fácil</em> tu día.</h1>
-      <p>Organiza tus estudios, lleva el control de tu negocio y resuelve tareas cotidianas con las apps y extensiones de YaCon.</p>
-      <a class="primary" href="./catalogo/index.html">Explorar catálogo</a>
-    </div>
-    <div class="showcase" aria-hidden="true">
-      <div class="orbit orbit-one"></div><div class="orbit orbit-two"></div>
-      <div class="mock-window">
-        <div class="mock-bar"><span></span><span></span><span></span><b>Business Control</b></div>
-        <div class="mock-body">
-          <div class="mock-menu"><i></i><i></i><i></i><i></i></div>
-          <div class="mock-content"><div class="mock-title">Resumen del negocio</div><div class="mock-tiles"><div>Ingresos<b>RD$ 24,800</b></div><div>Gastos<b>RD$ 9,650</b></div></div><div class="mock-chart"><div class="chart-bars"><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i></div></div></div>
-        </div>
+<main id="contenido">
+  <section class="finder" aria-labelledby="home-title">
+    <div class="wrap finder-inner">
+      <h1 id="home-title">Encuentra tu próxima herramienta</h1>
+      <p>Apps para Android, programas para Windows y extensiones de navegador.</p>
+      <form class="home-search" id="home-search" role="search">
+        <input id="home-query" type="search" aria-label="Buscar en el catálogo" placeholder="Buscar en el catálogo">
+        <button type="submit">Buscar</button>
+      </form>
+      <div class="finder-platforms" role="group" aria-label="Filtrar por plataforma">
+        <button type="button" data-platform="android" aria-pressed="false">Android</button>
+        <button type="button" data-platform="windows" aria-pressed="false">Windows</button>
+        <button type="button" data-platform="extensions" aria-pressed="false">Extensiones</button>
       </div>
-      <div class="floating planner"><span>✓</span><div>Pensum Control<small>Materias aprobadas</small></div></div>
-      <div class="floating converter"><span>JPG</span><div>WebP → JPG<small>Archivos de imagen</small></div></div>
-      <span class="sample">Ilustración con datos de ejemplo</span>
     </div>
   </section>
-  <section class="about" aria-labelledby="testers-home-title">
-    <div>
-      <h2 id="testers-home-title">Prueba nuestras apps</h2>
-      <p>Recibe invitaciones para probar próximas versiones de YaCon Studio y cuéntanos qué podemos mejorar.</p>
-    </div>
-    <a class="secondary" href="./desarrollo/index.html#prueba-nuestras-apps">Ver programa de pruebas</a>
-  </section>
-  <section class="about" id="estudio" aria-labelledby="about-title">
-    <div><h2 id="about-title">Sobre YaCon Studio</h2><p>YaCon Studio reúne herramientas desarrolladas en República Dominicana con ayuda de la Inteligencia Artificial para estudiantes, pequeños negocios y personas que quieren ahorrar tiempo en sus tareas digitales.</p></div>
-    <a class="secondary" href="./catalogo/index.html">Ver aplicaciones</a>
-  </section>
-
+  <div class="wrap home-discovery">
+    <section aria-labelledby="tools-title">
+      <h2 id="tools-title">Herramientas destacadas</h2>
+      <div class="discovery-grid" id="discovery-grid" aria-live="polite"></div>
+    </section>
+    <aside class="tester-spotlight" aria-labelledby="tester-title">
+      <span class="tester-icon" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><rect x="7" y="3" width="10" height="18" rx="2"/><path d="M11 17h2m-3-6 1.5 1.5L14 10"/></svg></span>
+      <h2 id="tester-title">Prueba Pensum Control</h2>
+      <p>Participa en la prueba cerrada para Android.</p>
+      <a id="tester-link" href="./descargas/index.html?producto=pensum-control">Inscribirme como tester <span aria-hidden="true">→</span></a>
+    </aside>
+  </div>
 </main>
 <footer class="wrap footer"><a class="brand" href="./index.html"><span class="brand-icon" aria-hidden="true"></span>YaCon <span>Studio</span></a><span>República Dominicana</span></footer>
+<script src="./productos.js" defer></script>
+<script src="./inicio.js" defer></script>
 </body>
 </html>

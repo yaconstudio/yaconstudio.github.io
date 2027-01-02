@@ -313,3 +313,38 @@ button.primary{border:1px solid transparent}
 .help-list details{padding:13px 0;border-bottom:1px solid var(--line)}
 .help-list summary{font-weight:700;cursor:pointer}
 .help-list p{padding-top:8px}
+
+.home-page { background:#f8f6fa; }
+.finder { background:radial-gradient(ellipse at 50% 17%,#e9daf9,#f6f0fa 58%,#f8f6fa 90%); }
+.finder-inner { max-width:950px; text-align:center; padding-block:clamp(38px,6vw,78px) 34px; }
+.finder h1 { margin:0; color:#2b123e; font-size:clamp(2.35rem,5.1vw,4.35rem); line-height:1.04; letter-spacing:-.06em; }
+.finder p { color:#4c3c5a; margin:1rem auto 1.55rem; max-width:550px; line-height:1.55; }
+.home-search { display:flex; gap:9px; width:min(100%,640px); margin:auto; }
+.home-search input { min-width:0; flex:1; border:1px solid #ba9ed0; background:#fff; color:#2b123e; min-height:50px; border-radius:10px; padding:0 16px; }
+.home-search button { border:0; color:white; background:#692aa0; font-weight:730; border-radius:10px; padding:0 19px; }
+.home-search button:hover { background:#53217f; }
+.finder-platforms { display:flex; flex-wrap:wrap; justify-content:center; gap:8px; margin-top:15px; }
+.finder-platforms button { min-height:42px; border:1px solid #ddcaee; border-radius:999px; padding:0 15px; color:#492260; background:#f0e5f9; font-size:.89rem; font-weight:680; }
+.finder-platforms button:hover,.finder-platforms button[aria-pressed=true] { background:#5e2a8c; color:#fff; border-color:#5e2a8c; }
+.home-discovery { display:grid; grid-template-columns:minmax(0,2.25fr) minmax(0,1fr); gap:20px; padding-block:18px 45px; }
+.home-discovery h2 { color:#2b123e; margin:0 0 14px; font-size:clamp(1.55rem,3vw,2.2rem); line-height:1.08; letter-spacing:-.04em; }
+.discovery-grid { display:grid; grid-template-columns:repeat(2,minmax(0,1fr)); gap:12px; }
+.discovery-card { display:grid; grid-template-columns:auto minmax(0,1fr); align-items:start; gap:12px; min-height:128px; background:#fff; border:1px solid #e2dce8; border-radius:13px; padding:15px; }
+.discovery-card:hover { border-color:#9765c0; box-shadow:0 4px 12px #25103d0d; }
+.discovery-card h3 { margin:0; color:#2b123e; font-size:1.05rem; line-height:1.2; overflow-wrap:anywhere; }
+.discovery-card .product-status { margin-top:5px; }
+.discovery-card p { color:#554a5e; font-size:.86rem; line-height:1.35; margin:7px 0 0; }
+.discovery-card .product-icon { width:43px; height:43px; padding:8px; }
+.no-tools { grid-column:1/-1; margin:0; padding:18px; border:1px solid #e2dce8; border-radius:13px; }
+.tester-spotlight { align-self:start; margin-top:calc(clamp(1.55rem,3vw,2.2rem) * 1.08 + 14px); padding:clamp(18px,2.4vw,29px); border:1px solid #a7d9bd; border-radius:14px; background:#e8f7ef; }
+.tester-icon { display:grid; place-items:center; width:43px; height:43px; border-radius:11px; background:#ccecdf; color:#146c4e; margin-bottom:16px; }
+.tester-icon svg { width:25px; height:25px; }
+.tester-spotlight h2 { margin-bottom:9px; }
+.tester-spotlight p { color:#354b41; line-height:1.45; margin:0 0 17px; }
+.tester-spotlight a { display:inline-flex; align-items:center; justify-content:center; gap:8px; min-height:44px; width:100%; background:#146c4e; color:white; border-radius:8px; padding:7px 10px; font-weight:750; text-align:center; }
+.tester-spotlight a:hover { background:#0d573e; }
+.support-about { margin:0 0 36px; padding:21px 0 0; border-top:1px solid #ddd6e4; }
+.support-about h2 { margin:0 0 8px; }
+.support-about p { max-width:72ch; margin:0; color:var(--muted); line-height:1.62; }
+@media(max-width:880px) { .home-discovery { grid-template-columns:1fr; }.tester-spotlight{margin-top:0;}.tester-spotlight a{width:auto;} }
+@media(max-width:525px) { .discovery-grid { grid-template-columns:1fr; }.home-search button{padding-inline:13px;} }
