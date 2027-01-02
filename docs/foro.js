@@ -1,4 +1,8 @@
 const storageKey = 'yacon-studio-foro-local-v1';
+const maxTopics = 40;
+const maxReplies = 30;
+const eraseButton = document.querySelector('#erase-forum');
+const storageStatus = document.querySelector('#forum-storage-status');
 const grid = document.querySelector('.forum-grid');
 const list = document.querySelector('.forum-list');
 const empty = document.querySelector('#forum-empty');
@@ -39,7 +43,7 @@ function formPost(fields) {
 }
 
 function renderList(topics) {
-  for (const topic of topics.slice(0, 40)) {
+  for (const topic of topics.slice(0, maxTopics)) {
     const item = node('li');
     const link = node('a', topic.title);
     link.href = linkFor(topic.id);
@@ -103,6 +107,10 @@ function renderTopic(topic) {
         feedback.textContent = 'El tema ya no está disponible en este navegador.';
         return;
       }
+      if (saved.replies.length >= maxReplies) {
+        feedback.textContent = 'Este tema llegó al límite de 30 respuestas.';
+        return;
+      }
       saved.replies.push(post);
       saveTopics(topics);
       replies.replaceChildren(...saved.replies.map(renderPost));
@@ -144,10 +152,26 @@ form.addEventListener('submit', event => {
   }
   try {
     const topic = { ...post, id: crypto.randomUUID(), title, category, replies: [] };
-    saveTopics([topic, ...readTopics()]);
+    const topics = readTopics();
+    if (topics.length >= maxTopics) {
+      status.textContent = 'El foro llegó al límite de 40 temas guardados.';
+      return;
+    }
+    saveTopics([topic, ...topics]);
     location.assign(linkFor(topic.id));
   } catch {
     status.textContent = 'No se pudo guardar el tema. Comprueba el almacenamiento del navegador.';
+  }
+});
+
+if (eraseButton) eraseButton.hidden = false;
+eraseButton?.addEventListener('click', () => {
+  if (!window.confirm('¿Borrar todos los temas y respuestas guardados en este navegador? Esta acción no se puede deshacer.')) return;
+  try {
+    localStorage.removeItem(storageKey);
+    location.replace('./index.html');
+  } catch {
+    storageStatus.textContent = 'No se pudieron borrar los datos del foro en este navegador.';
   }
 });
 
